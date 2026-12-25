@@ -1,12 +1,131 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>Your Name</title>
-  </head>
-  <body>
-    <h1>Your English Name Kunke Li</h1>
-    <p>Undergraduate Student, Tsinghua University</p>
-    <p>Email: lkk24@mails.tsinghua.edu.cn</p>
-  </body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kunke Li | Tsinghua University</title>
+  <meta name="description" content="Kunke Li, undergraduate student at Tsinghua University. Research interests include flow matching, inverse problems, neural fields, EIT, and AI agents for battery research.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://likunke169-star.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/kl.svg">
+  <script>
+    try {
+      const mode = localStorage.getItem("color-mode");
+      if (mode === "dark" || mode === "light") document.documentElement.dataset.theme = mode;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body id="about">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14.3A9.1 9.1 0 0 1 9.7 3.2a9 9 0 1 0 11 11.1Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2M4.6 4.6 6 6m12 12 1.4 1.4M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 7.7 6.1a2.1 2.1 0 0 0 2.6 0L21 6"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12.5" height="13" rx="2.5"/><path d="M15.5 5.6V5A2.5 2.5 0 0 0 13 2.5H5.5A2.5 2.5 0 0 0 3 5v8a2.5 2.5 0 0 0 2.5 2.5H6"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .8A11.5 11.5 0 0 0 8.36 23.2c.58.11.79-.25.79-.56v-2.18c-3.2.69-3.87-1.35-3.87-1.35-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.09 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18a10.96 10.96 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.09 0 4.42-2.7 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.18c0 .31.21.68.79.56A11.5 11.5 0 0 0 12 .8Z"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a href="#about" class="brand" aria-label="Kunke Li home"><img src="assets/kl.svg" alt="" width="50" height="46"></a>
+    <nav aria-label="Main">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#research">Research</a>
+      <a href="mailto:lkk24@mails.tsinghua.edu.cn" id="contact-link">Contact</a>
+      <span class="separator" aria-hidden="true"></span>
+      <button id="theme" class="icon-button" aria-label="Switch color theme" hidden>
+        <svg class="icon"><use href="#moon"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="profile" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name">Kunke Li</h1>
+        <p class="affiliation">Undergraduate Student <span class="at">at</span> <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a></p>
+        <p class="bio">I’m interested in how generative models can recover hidden structure from indirect measurements, and how AI agents can help with battery research.</p>
+        <div class="links">
+          <a class="action primary" href="mailto:lkk24@mails.tsinghua.edu.cn"><svg class="icon"><use href="#mail"/></svg>Email me</a>
+          <a class="action secondary" href="https://github.com/likunke169-star"><svg class="icon"><use href="#github"/></svg>GitHub<svg class="icon external"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <img class="campus" src="assets/second-gate.webp" width="1536" height="1024" fetchpriority="high" alt="A violet ink sketch of Tsinghua University’s Second Gate, with a bicycle parked beneath the trees.">
+    </section>
+    <section id="research" aria-labelledby="interests">
+      <h2 id="interests">Research Interests</h2>
+      <div class="topics">
+        <article>
+          <img src="assets/flow.svg" width="160" height="90" alt="">
+          <h3>Flow Matching</h3>
+          <p>Learning paths from noise to data.</p>
+          <template>
+            <p>How can a model learn to move a cloud of random points into the shape of a data distribution?</p>
+            <p>Flow matching trains a model to predict a velocity at each point and time. Following those velocities turns a noise sample into a new data sample.</p>
+          </template>
+        </article>
+        <article>
+          <img src="assets/inverse.svg" width="160" height="90" alt="">
+          <h3>Inverse Problems</h3>
+          <p>Recovering signals from partial data.</p>
+          <template>
+            <p>When several images fit the same measurements, how can we tell which details to trust?</p>
+            <p>A blurry photograph is a simple example. A reconstruction should reproduce the photograph when blurred again, yet many different sharp images can pass that test.</p>
+          </template>
+        </article>
+        <article>
+          <img src="assets/neural.svg" width="160" height="90" alt="">
+          <h3>Neural Fields</h3>
+          <p>Mapping coordinates to physical quantities.</p>
+          <template>
+            <p>Can we learn a continuous map of a physical quantity from a few scattered observations?</p>
+            <p>A neural field takes coordinates as input and predicts a value at that location. For instance, a network could estimate temperature at points between sensors.</p>
+          </template>
+        </article>
+        <article>
+          <img src="assets/eit.svg" width="160" height="90" alt="">
+          <h3>EIT</h3>
+          <p>Electrical impedance tomography.</p>
+          <template>
+            <p>What can voltages measured on the boundary tell us about conductivity inside an object?</p>
+            <p>In electrical impedance tomography (EIT), electrodes apply small currents and measure voltages. Estimating the internal conductivity from those readings is an inverse problem.</p>
+          </template>
+        </article>
+        <article>
+          <img src="assets/battery.svg" width="160" height="90" alt="">
+          <h3>Battery Agents</h3>
+          <p>AI agents for battery data analysis.</p>
+          <template>
+            <p>Could an AI agent help explain why two battery cells age at different rates?</p>
+            <p>One way to explore this question is to have an agent compare cycling records, check test conditions, and point back to the measurements behind each observation.</p>
+          </template>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© <span id="year"></span> Kunke Li</span>
+    <a href="mailto:lkk24@mails.tsinghua.edu.cn"><svg class="icon"><use href="#mail"/></svg>lkk24@mails.tsinghua.edu.cn</a>
+  </footer>
+  <dialog id="details" aria-labelledby="detail-title">
+    <button class="icon-button dismiss" aria-label="Close" autofocus><svg class="icon"><use href="#close"/></svg></button>
+    <img width="160" height="90" alt="">
+    <h2 id="detail-title"></h2>
+    <div class="explanation"></div>
+  </dialog>
+  <dialog id="contact" aria-labelledby="contact-title">
+    <button class="icon-button dismiss" aria-label="Close" autofocus><svg class="icon"><use href="#close"/></svg></button>
+    <h2 id="contact-title">Contact</h2>
+    <p>Kunke Li · Tsinghua University</p>
+    <div class="address">
+      <a href="mailto:lkk24@mails.tsinghua.edu.cn">lkk24@mails.tsinghua.edu.cn</a>
+      <button class="icon-button" id="copy-email" aria-label="Copy email address" title="Copy email address"><svg class="icon"><use href="#copy"/></svg></button>
+    </div>
+    <p class="status" role="status"></p>
+    <a class="download" href="assets/kunke-li.vcf" download="Kunke Li.vcf">Save contact <span aria-hidden="true">↓</span></a>
+  </dialog>
+</body>
 </html>
